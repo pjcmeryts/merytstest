@@ -16,7 +16,7 @@
   <div class="card">
     <h1>🌤️ 5-Tage Wettervorhersage Berlin</h1>
     <canvas id="weatherChart"></canvas>
-    <div class="footer">Zuletzt aktualisiert: 21.12.2026, 17:38:32</div>
+    <div class="footer">Zuletzt aktualisiert: 22.12.2026, 15:47:44</div>
   </div>
 
   <script>
@@ -24,11 +24,11 @@
     new Chart(ctx, {
       type: 'line',
       data: {
-        labels: ["2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25"],
+        labels: ["2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26"],
         datasets: [
           {
             label: 'Höchsttemperatur (°C)',
-            data: [6.8,4.8,4.8,9.8,11.8],
+            data: [5.1,5.4,8.7,10.3,10.3],
             borderColor: '#ef4444',
             backgroundColor: 'rgba(239, 68, 68, 0.1)',
             fill: true,
@@ -36,7 +36,7 @@
           },
           {
             label: 'Tiefsttemperatur (°C)',
-            data: [3.5,1.6,1.6,4.7,8.2],
+            data: [1.7,0.5,5.4,6.3,7.6],
             borderColor: '#3b82f6',
             backgroundColor: 'rgba(59, 130, 246, 0.1)',
             fill: true,
